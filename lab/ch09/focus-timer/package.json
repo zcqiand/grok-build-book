@@ -1,0 +1,12 @@
+{
+  "name": "ch09-focus-timer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

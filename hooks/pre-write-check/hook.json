@@ -1,0 +1,5 @@
+{
+  "name": "pre-write-check",
+  "trigger": "before_file_write",
+  "command": "sh hooks/pre-write-check/pre-write-check.sh"
+}

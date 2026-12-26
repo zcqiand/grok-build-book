@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ch09 focus-timer</title>
+    <style>
+      /* 读数用大号等宽字并锁定数字等宽：逐帧跳动时字宽一致，不左右抖动 */
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 0;
+      }
+      .panel {
+        max-width: 420px;
+        margin: 40px auto;
+        padding: 0 16px;
+      }
+      #time-display {
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 64px;
+        text-align: center;
+        font-variant-numeric: tabular-nums;
+      }
+      .controls {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+      }
+      button {
+        font-size: 18px;
+        padding: 10px 24px;
+      }
+      #session-list {
+        margin-top: 24px;
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="panel">
+      <div id="time-display">00:00.0</div>
+      <div class="controls">
+        <button id="btn-start">开始</button>
+        <button id="btn-pause">暂停</button>
+        <button id="btn-resume">继续</button>
+        <button id="btn-reset">重置</button>
+      </div>
+      <ul id="session-list"></ul>
+    </div>
+    <!-- module 脚本经 file:// 直开会受浏览器同源限制，用本地静态服务加载 -->
+    <script type="module" src="dist/timer.js"></script>
+  </body>
+</html>

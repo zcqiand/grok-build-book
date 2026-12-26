@@ -1,0 +1,874 @@
+[
+  {
+    "title": "代码清单2-1: grok CLI 安装与版本验证",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单2-1_ grok CLI 安装与版本验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: grok CLI 首跑：启动交互会话",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单2-2_ grok CLI 首跑：启动交互会话.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: 克隆随书仓 grok-build-book",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单2-3_ 克隆随书仓 grok-build-book.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: wordcount 的 package.json",
+    "lang": "json",
+    "chapter_file": "chapter-004.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单4-1_ wordcount 的 package.json.json",
+    "source": "code/grok-build-book/lab/ch04/wordcount/package.json"
+  },
+  {
+    "title": "代码清单4-2: 命令行入口 index.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 93,
+    "extracted_file": "src\\代码清单4-2_ 命令行入口 index.ts.ts",
+    "source": "code/grok-build-book/lab/ch04/wordcount/src/index.ts"
+  },
+  {
+    "title": "代码清单4-3: 安装依赖并编译运行",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单4-3_ 安装依赖并编译运行.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 修正前的计数写法（示意片段——非仓内文件）",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单4-4_ 修正前的计数写法（示意片段——非仓内文件）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: 修正后的统计模块 stats.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单4-5_ 修正后的统计模块 stats.ts.ts",
+    "source": "code/grok-build-book/lab/ch04/wordcount/src/stats.ts"
+  },
+  {
+    "title": "代码清单7-1: 反例版运费计算（示意片段——非仓内文件）",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单7-1_ 反例版运费计算（示意片段——非仓内文件）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: 正例版运费计算 shipping.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单7-3_ 正例版运费计算 shipping.ts.ts",
+    "source": "code/grok-build-book/lab/ch07/shipping-fee/src/shipping.ts"
+  },
+  {
+    "title": "代码清单8-1: 成员列表页的渲染结构（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单8-1_ 成员列表页的渲染结构（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单8-2: 搜索选人添加成员的处理函数（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单8-2_ 搜索选人添加成员的处理函数（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单8-3: 编辑与状态切换双通道（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单8-3_ 编辑与状态切换双通道（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单8-4: 分配角色的处理函数（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单8-4_ 分配角色的处理函数（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单8-5: 成员模块回归验证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 193,
+    "extracted_file": "src\\代码清单8-5_ 成员模块回归验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: focus-timer 计时核心 timer.ts（含待修缺陷）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单9-1_ focus-timer 计时核心 timer.ts（含待修缺陷）.ts",
+    "source": "code/grok-build-book/lab/ch09/focus-timer/src/timer.ts"
+  },
+  {
+    "title": "代码清单9-2: 会话统计模块 sessions.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单9-2_ 会话统计模块 sessions.ts.ts",
+    "source": "code/grok-build-book/lab/ch09/focus-timer/src/sessions.ts"
+  },
+  {
+    "title": "代码清单9-3: 安装依赖并构建运行",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单9-3_ 安装依赖并构建运行.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: Design 切面的样式改写（示意片段——非仓内文件）",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单9-4_ Design 切面的样式改写（示意片段——非仓内文件）.tsx",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: Tab 补全高频场景示意（教学片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单10-1_ Tab 补全高频场景示意（教学片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: 装依赖阶段命令链",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单11-1_ 装依赖阶段命令链.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 跑测试阶段命令",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单11-2_ 跑测试阶段命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 起服务与验证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单11-3_ 起服务与验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 对齐官方文档口径的分页查询（教学片段——非仓内文件）",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 88,
+    "extracted_file": "src\\代码清单12-1_ 对齐官方文档口径的分页查询（教学片段——非仓内文件）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: 开出双工作树并核对工作树清单",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单13-1_ 开出双工作树并核对工作树清单.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: 合同页头部与新建合同按钮（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单13-2_ 合同页头部与新建合同按钮（节选）.tsx",
+    "source": "code/lab-management-system-nextjs/src/app/(console)/contracts/page.tsx"
+  },
+  {
+    "title": "代码清单13-3: 新建合同的弹窗与创建提交（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单13-3_ 新建合同的弹窗与创建提交（节选）.tsx",
+    "source": "code/lab-management-system-nextjs/src/app/(console)/contracts/page.tsx"
+  },
+  {
+    "title": "代码清单13-4: 合同列表行与行内操作（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单13-4_ 合同列表行与行内操作（节选）.tsx",
+    "source": "code/lab-management-system-nextjs/src/app/(console)/contracts/page.tsx"
+  },
+  {
+    "title": "代码清单13-5: 分支一的合同面回归命令",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单13-5_ 分支一的合同面回归命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-6: 取消任务按钮（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单13-6_ 取消任务按钮（节选）.tsx",
+    "source": "code/lab-management-system-nextjs/src/features/task-assignment/TaskAssignmentPage.tsx"
+  },
+  {
+    "title": "代码清单13-7: 流程状态机的三张静态表",
+    "lang": "ts",
+    "chapter_file": "chapter-013.md",
+    "line": 255,
+    "extracted_file": "src\\代码清单13-7_ 流程状态机的三张静态表.ts",
+    "source": "code/lab-management-system-nextjs/src/state/transitions.ts"
+  },
+  {
+    "title": "代码清单13-8: 流程状态机校验与历史追加（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-013.md",
+    "line": 311,
+    "extracted_file": "src\\代码清单13-8_ 流程状态机校验与历史追加（节选）.ts",
+    "source": "code/lab-management-system-nextjs/src/state/flowReducer.ts"
+  },
+  {
+    "title": "代码清单13-9: 分支二的回归命令",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 366,
+    "extracted_file": "src\\代码清单13-9_ 分支二的回归命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-10: 双分支合并收束命令",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 383,
+    "extracted_file": "src\\代码清单13-10_ 双分支合并收束命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 租户维护页的命名证据（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单14-2_ 租户维护页的命名证据（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/page.tsx"
+  },
+  {
+    "title": "代码清单14-3: 租户角色页的命名证据（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单14-3_ 租户角色页的命名证据（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/roles/page.tsx"
+  },
+  {
+    "title": "代码清单14-5: 命名规范 rules 文件（rules-naming.md 全文）",
+    "lang": "markdown",
+    "chapter_file": "chapter-014.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单14-5_ 命名规范 rules 文件（rules-naming.md 全文）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: 目录结构 rules 文件（rules-structure.md 全文）",
+    "lang": "markdown",
+    "chapter_file": "chapter-014.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单14-6_ 目录结构 rules 文件（rules-structure.md 全文）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: 提交规范 rules 文件（rules-commit.md 全文）",
+    "lang": "markdown",
+    "chapter_file": "chapter-014.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单14-7_ 提交规范 rules 文件（rules-commit.md 全文）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: commit-helper 清单文件（SKILL.md）",
+    "lang": "markdown",
+    "chapter_file": "chapter-015.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单15-1_ commit-helper 清单文件（SKILL.md）.md",
+    "source": "code/grok-build-book/skills/commit-helper/SKILL.md"
+  },
+  {
+    "title": "代码清单15-2: 团队提交说明规范（参照文件）",
+    "lang": "markdown",
+    "chapter_file": "chapter-015.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单15-2_ 团队提交说明规范（参照文件）.md",
+    "source": "code/grok-build-book/skills/commit-helper/references/commit-rules.md"
+  },
+  {
+    "title": "代码清单16-1: pre-write-check 的 hook 配置（最小可用结构）",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单16-1_ pre-write-check 的 hook 配置（最小可用结构）.json",
+    "source": "code/grok-build-book/hooks/pre-write-check/hook.json"
+  },
+  {
+    "title": "代码清单16-2: pre-write-check 检查脚本",
+    "lang": "sh",
+    "chapter_file": "chapter-016.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单16-2_ pre-write-check 检查脚本.txt",
+    "source": "code/grok-build-book/hooks/pre-write-check/pre-write-check.sh"
+  },
+  {
+    "title": "代码清单16-4: pre-commit-audit 的 hook 配置（最小可用结构）",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单16-4_ pre-commit-audit 的 hook 配置（最小可用结构）.json",
+    "source": "code/grok-build-book/hooks/pre-commit-audit/hook.json"
+  },
+  {
+    "title": "代码清单16-5: pre-commit-audit 审计脚本",
+    "lang": "sh",
+    "chapter_file": "chapter-016.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单16-5_ pre-commit-audit 审计脚本.txt",
+    "source": "code/grok-build-book/hooks/pre-commit-audit/pre-commit-audit.sh"
+  },
+  {
+    "title": "代码清单17-1: 数据库源 MCP server 接入配置样例",
+    "lang": "json",
+    "chapter_file": "chapter-017.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单17-1_ 数据库源 MCP server 接入配置样例.json",
+    "source": "code/grok-build-book/mcp/inventory-db.mcp.json"
+  },
+  {
+    "title": "代码清单17-4: 发次① 手工核对用的统计语句（教学片段）",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单17-4_ 发次① 手工核对用的统计语句（教学片段）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: 文档源 MCP server 接入配置样例",
+    "lang": "json",
+    "chapter_file": "chapter-017.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单17-5_ 文档源 MCP server 接入配置样例.json",
+    "source": "code/grok-build-book/mcp/team-docs.mcp.json"
+  },
+  {
+    "title": "代码清单18-1: 子智能体任务卡模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-018.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单18-1_ 子智能体任务卡模板.md",
+    "source": "code/grok-build-book/subagents/task-card-template.md"
+  },
+  {
+    "title": "代码清单18-2: 填好的示例任务卡（saas 仓 SQL 拼接盘点）",
+    "lang": "markdown",
+    "chapter_file": "chapter-018.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单18-2_ 填好的示例任务卡（saas 仓 SQL 拼接盘点）.md",
+    "source": "code/grok-build-book/subagents/examples/task-card-inventory-example.md"
+  },
+  {
+    "title": "代码清单18-3: 派发与回收记录模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-018.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单18-3_ 派发与回收记录模板.md",
+    "source": "code/grok-build-book/subagents/orchestration-log-template.md"
+  },
+  {
+    "title": "代码清单19-1: 扩展选型评估清单模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单19-1_ 扩展选型评估清单模板.md",
+    "source": "code/grok-build-book/extension-selection-checklist.md"
+  },
+  {
+    "title": "代码清单19-2: 扩展评估记录条目模板",
+    "lang": "json",
+    "chapter_file": "chapter-019.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单19-2_ 扩展评估记录条目模板.json",
+    "source": "code/grok-build-book/extension-eval-record.json"
+  },
+  {
+    "title": "代码清单19-3: 安装配置实录步骤记录模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单19-3_ 安装配置实录步骤记录模板.md",
+    "source": "code/grok-build-book/extension-install-log.md"
+  },
+  {
+    "title": "代码清单20-1: saas 仓定向回归命令（本章 5 个 fn）",
+    "lang": "bash",
+    "chapter_file": "chapter-020.md",
+    "line": 50,
+    "extracted_file": "src\\代码清单20-1_ saas 仓定向回归命令（本章 5 个 fn）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: 更新租户的 mutation 与编辑提交函数（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单20-2_ 更新租户的 mutation 与编辑提交函数（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/page.tsx"
+  },
+  {
+    "title": "代码清单20-3: 成员列表的契约注释、归一化函数与角色查询传参（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单20-3_ 成员列表的契约注释、归一化函数与角色查询传参（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单20-4: whoami 的租户回退链、roleIds 批量查询与异常出口（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 129,
+    "extracted_file": "src\\代码清单20-4_ whoami 的租户回退链、roleIds 批量查询与异常出口（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/api/v1/me/route.ts"
+  },
+  {
+    "title": "代码清单20-5: 授权码签发的契约头注释、zod 校验与 TTL 解析（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单20-5_ 授权码签发的契约头注释、zod 校验与 TTL 解析（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/api/v1/oauth/authorize/route.ts"
+  },
+  {
+    "title": "代码清单20-6: token 端点的 schema、轮换补偿段与 refresh 分支响应（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单20-6_ token 端点的 schema、轮换补偿段与 refresh 分支响应（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/api/v1/oauth/token/route.ts"
+  },
+  {
+    "title": "代码清单20-7: signTestToken 的动态导入写法（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 230,
+    "extracted_file": "src\\代码清单20-7_ signTestToken 的动态导入写法（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/lib/jwt.ts"
+  },
+  {
+    "title": "代码清单20-8: oauth-store 的 TTL 解析与 globalThis 单例（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-020.md",
+    "line": 256,
+    "extracted_file": "src\\代码清单20-8_ oauth-store 的 TTL 解析与 globalThis 单例（节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/lib/oauth-store.ts"
+  },
+  {
+    "title": "代码清单21-1: 角色页 CRUD 段节选（创建 / 更新 / 删除角色，节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-021.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单21-1_ 角色页 CRUD 段节选（创建 _ 更新 _ 删除角色，节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/roles/page.tsx"
+  },
+  {
+    "title": "代码清单21-2: 成员页 CRUD 段节选（列表查询 + 添加成员 + 更新 + 移除，节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-021.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单21-2_ 成员页 CRUD 段节选（列表查询 + 添加成员 + 更新 + 移除，节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单21-3: 应用订阅页段节选（订阅 / 更新订阅 / 取消订阅，节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-021.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单21-3_ 应用订阅页段节选（订阅 _ 更新订阅 _ 取消订阅，节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/applications/page.tsx"
+  },
+  {
+    "title": "代码清单21-4: 平台菜单页段节选（创建 / 更新 / 删除菜单，节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-021.md",
+    "line": 279,
+    "extracted_file": "src\\代码清单21-4_ 平台菜单页段节选（创建 _ 更新 _ 删除菜单，节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/admin/clients/[clientId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单21-5: 四页共享类型冲突面——orval 生成契约类型（生成文件，节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-021.md",
+    "line": 365,
+    "extracted_file": "src\\代码清单21-5_ 四页共享类型冲突面——orval 生成契约类型（生成文件，节选）.ts",
+    "source": "code/saas-identity-platform-nextjs/src/api/endpoints/title.schemas.ts"
+  },
+  {
+    "title": "代码清单21-6: ch021 四页定向回归命令（vitest ^2.1，路径限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-021.md",
+    "line": 515,
+    "extracted_file": "src\\代码清单21-6_ ch021 四页定向回归命令（vitest ^2.1，路径限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: 云端分支的本地回收与验证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-023.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单23-2_ 云端分支的本地回收与验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: 仪表盘页面组件 SummaryPage.tsx（全文）",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单24-1_ 仪表盘页面组件 SummaryPage.tsx（全文）.tsx",
+    "source": "code/lab-management-system-nextjs/src/features/summary/SummaryPage.tsx"
+  },
+  {
+    "title": "代码清单24-2: 本章绑定功能点的定向回归命令（lab 仓仓根执行）",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单24-2_ 本章绑定功能点的定向回归命令（lab 仓仓根执行）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: CI 与门禁的测试分层开关（vitest.config.ts 节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-024.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单24-3_ CI 与门禁的测试分层开关（vitest.config.ts 节选）.ts",
+    "source": "code/lab-management-system-nextjs/vitest.config.ts"
+  },
+  {
+    "title": "代码清单24-4: 案例仓 CI 配置（ci.yml 节选）",
+    "lang": "yaml",
+    "chapter_file": "chapter-024.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单24-4_ 案例仓 CI 配置（ci.yml 节选）.yml",
+    "source": "code/lab-management-system-nextjs/.github/workflows/ci.yml"
+  },
+  {
+    "title": "代码清单24-5: headless 审查任务段（设计草案，非仓内文件，随书仓收录）",
+    "lang": "yaml",
+    "chapter_file": "chapter-024.md",
+    "line": 207,
+    "extracted_file": "src\\代码清单24-5_ headless 审查任务段（设计草案，非仓内文件，随书仓收录）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单24-6: 审查对象示例：动态菜单端点（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 255,
+    "extracted_file": "src\\代码清单24-6_ 审查对象示例：动态菜单端点（节选）.tsx",
+    "source": "code/lab-management-system-nextjs/src/app/api/auth/menus/route.ts"
+  },
+  {
+    "title": "代码清单25-1: ACP 接入声明样例（结构示意）",
+    "lang": "json",
+    "chapter_file": "chapter-025.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单25-1_ ACP 接入声明样例（结构示意）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: 计划文档骨架（教学片段——非仓内文件）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单27-1_ 计划文档骨架（教学片段——非仓内文件）.tsx",
+    "source": null
+  },
+  {
+    "title": "代码清单27-2: 菜单页取数与换父级段（列表 hook + 树构造 + onMove，节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 93,
+    "extracted_file": "src\\代码清单27-2_ 菜单页取数与换父级段（列表 hook + 树构造 + onMove，节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/admin/clients/[clientId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单27-3: 菜单页功能节点锚点段（新建入口，节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 140,
+    "extracted_file": "src\\代码清单27-3_ 菜单页功能节点锚点段（新建入口，节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/admin/clients/[clientId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单27-4: 菜单页操作列按钮段（移动 / 编辑 / 删除，节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单27-4_ 菜单页操作列按钮段（移动 _ 编辑 _ 删除，节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/admin/clients/[clientId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单27-5: 授权页授权态管理段（查询 + 编辑门控，节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单27-5_ 授权页授权态管理段（查询 + 编辑门控，节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/roles/[roleId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单27-6: 授权页保存段（整批提交 + 操作按钮，节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 216,
+    "extracted_file": "src\\代码清单27-6_ 授权页保存段（整批提交 + 操作按钮，节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/roles/[roleId]/menus/page.tsx"
+  },
+  {
+    "title": "代码清单27-7: 根布局全文（有效菜单功能节点的锚点位）",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单27-7_ 根布局全文（有效菜单功能节点的锚点位）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/layout.tsx"
+  },
+  {
+    "title": "代码清单27-8: 菜单模块构建与定向回归命令（vitest ^2.1，路径限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单27-8_ 菜单模块构建与定向回归命令（vitest ^2.1，路径限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-1: 流程管线阶段常量 flow-stages.ts（全文）",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单28-1_ 流程管线阶段常量 flow-stages.ts（全文）.tsx",
+    "source": "code/lab-management-system-nextjs/src/features/flow-pipeline/flow-stages.ts"
+  },
+  {
+    "title": "代码清单28-2: 报告审核页 ReportReviewPage.tsx（全文）",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单28-2_ 报告审核页 ReportReviewPage.tsx（全文）.tsx",
+    "source": "code/lab-management-system-nextjs/src/features/reports/ReportReviewPage.tsx"
+  },
+  {
+    "title": "代码清单28-3: 详情页四路数据聚合段（节选，行 34-58）",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单28-3_ 详情页四路数据聚合段（节选，行 34-58）.tsx",
+    "source": "code/lab-management-system-nextjs/src/features/receipts/ReceiptDetailPage.tsx"
+  },
+  {
+    "title": "代码清单28-4: 重构工作区搭建命令（示例名重构分支 refactor/report-pages）",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单28-4_ 重构工作区搭建命令（示例名重构分支 refactor_report-pages）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-5: FlowStagePage 职责分块提案（设计草案——非仓内文件）",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单28-5_ FlowStagePage 职责分块提案（设计草案——非仓内文件）.tsx",
+    "source": null
+  },
+  {
+    "title": "代码清单28-6: 重构后定向回归命令（lab 仓，vitest ^4.0 口径）",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 265,
+    "extracted_file": "src\\代码清单28-6_ 重构后定向回归命令（lab 仓，vitest ^4.0 口径）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-1: whoami 响应链的串行查询与异常出口",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单29-1_ whoami 响应链的串行查询与异常出口.ts",
+    "source": "code/saas-identity-platform-nextjs/src/app/api/v1/me/route.ts"
+  },
+  {
+    "title": "代码清单29-2: whoami 两处缺陷的修复示意（教学片段）",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单29-2_ whoami 两处缺陷的修复示意（教学片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单29-3: saas 仓定向回归命令（vitest ^2.1.0）",
+    "lang": "bash",
+    "chapter_file": "chapter-029.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单29-3_ saas 仓定向回归命令（vitest ^2.1.0）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-4: 租户切换器的数据源与显示名回退链",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单29-4_ 租户切换器的数据源与显示名回退链.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/components/tenant-switcher.tsx"
+  },
+  {
+    "title": "代码清单29-5: 用户名映射漂移的定位注释与登出菜单项",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单29-5_ 用户名映射漂移的定位注释与登出菜单项.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/components/user-menu.tsx"
+  },
+  {
+    "title": "代码清单29-6: SSO 回调的两段已修史实注释",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 178,
+    "extracted_file": "src\\代码清单29-6_ SSO 回调的两段已修史实注释.ts",
+    "source": "code/lab-management-system-nextjs/src/app/api/auth/sso/callback/route.ts"
+  },
+  {
+    "title": "代码清单29-7: 两条会话轨道的权限处理",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单29-7_ 两条会话轨道的权限处理.ts",
+    "source": "code/lab-management-system-nextjs/src/state/authStore.ts"
+  },
+  {
+    "title": "代码清单29-8: 权限缺口的最小修复示意（教学片段）",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单29-8_ 权限缺口的最小修复示意（教学片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单29-9: lab 仓定向回归命令（vitest ^4.0.0）",
+    "lang": "bash",
+    "chapter_file": "chapter-029.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单29-9_ lab 仓定向回归命令（vitest ^4.0.0）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单30-1: saas 仓冻结 tag 根目录盘点（命令与完整输出）",
+    "lang": "bash",
+    "chapter_file": "chapter-030.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单30-1_ saas 仓冻结 tag 根目录盘点（命令与完整输出）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单30-2: 全局壳 layout.tsx（全文）",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单30-2_ 全局壳 layout.tsx（全文）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/layout.tsx"
+  },
+  {
+    "title": "代码清单30-3: 租户表单字段定义（节选）",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单30-3_ 租户表单字段定义（节选）.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/page.tsx"
+  },
+  {
+    "title": "代码清单31-1: 应用根布局的认证守卫",
+    "lang": "tsx",
+    "chapter_file": "chapter-031.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单31-1_ 应用根布局的认证守卫.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/layout.tsx"
+  },
+  {
+    "title": "代码清单31-2: 角色列表行的操作入口",
+    "lang": "tsx",
+    "chapter_file": "chapter-031.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单31-2_ 角色列表行的操作入口.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/roles/page.tsx"
+  },
+  {
+    "title": "代码清单31-3: 成员分配角色的提交处理",
+    "lang": "tsx",
+    "chapter_file": "chapter-031.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单31-3_ 成员分配角色的提交处理.tsx",
+    "source": "code/saas-identity-platform-nextjs/src/app/tenants/[tenantId]/members/page.tsx"
+  },
+  {
+    "title": "代码清单31-4: 菜单接口的令牌校验与快照自愈",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单31-4_ 菜单接口的令牌校验与快照自愈.ts",
+    "source": "code/lab-management-system-nextjs/src/app/api/auth/menus/route.ts"
+  },
+  {
+    "title": "代码清单31-5: 任务流转的状态与角色常量",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单31-5_ 任务流转的状态与角色常量.ts",
+    "source": "code/lab-management-system-nextjs/src/state/transitions.ts"
+  },
+  {
+    "title": "代码清单32-1: 快照留档条目结构示范（教学片段——非仓内文件）",
+    "lang": "json",
+    "chapter_file": "chapter-032.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单32-1_ 快照留档条目结构示范（教学片段——非仓内文件）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单32-2: 双仓版本适配可执行清单（教学片段）",
+    "lang": "markdown",
+    "chapter_file": "chapter-032.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单32-2_ 双仓版本适配可执行清单（教学片段）.md",
+    "source": null
+  }
+]

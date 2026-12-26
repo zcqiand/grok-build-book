@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "team-docs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "D:/team-docs"],
+      "env": {}
+    }
+  }
+}
