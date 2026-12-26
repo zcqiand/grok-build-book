@@ -1,0 +1,28 @@
+{
+  "extension_name": "填写扩展名",
+  "evaluated_by": "填写评估人",
+  "source_channel": "官方扩展渠道",
+  "evaluated_at": "YYYY-MM-DD",
+  "dimensions": {
+    "maintenance": {
+      "last_update_within_threshold": null,
+      "issues_answered": null,
+      "release_notes_coherent": null,
+      "verdict": "pending"
+    },
+    "permission_scope": {
+      "declarations_reviewed": null,
+      "all_mapped_to_features": null,
+      "no_overbroad_requests": null,
+      "verdict": "pending"
+    },
+    "uninstall_cost": {
+      "uninstall_path_documented": null,
+      "residue_cleanup_confirmed": null,
+      "post_uninstall_check_planned": null,
+      "verdict": "pending"
+    }
+  },
+  "decision": "pending",
+  "notes": ""
+}

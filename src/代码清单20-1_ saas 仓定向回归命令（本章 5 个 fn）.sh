@@ -1,0 +1,1 @@
+npx vitest run tests/integration/oauth-authorize.test.ts tests/integration/oauth-token.test.ts tests/integration/oauth-token-race.test.ts tests/integration/tenant-list.test.tsx tests/integration/members-create-relink.test.ts --reporter=basic

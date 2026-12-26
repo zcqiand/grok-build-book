@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "inventory-db": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost:5432/inventory"],
+      "env": {}
+    }
+  }
+}

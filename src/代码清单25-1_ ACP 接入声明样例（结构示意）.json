@@ -1,0 +1,7 @@
+{
+  "client": "team-console",
+  "agent": {
+    "command": "grok",
+    "args": []
+  }
+}

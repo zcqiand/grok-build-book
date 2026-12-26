@@ -1,0 +1,1 @@
+npx vitest run tests/integration/auth-login.test.ts tests/integration/auth-logout.test.ts tests/integration/tenant-switch.test.tsx tests/integration/user-menu.test.tsx --reporter=basic

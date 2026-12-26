@@ -1,0 +1,5 @@
+{
+  "name": "pre-commit-audit",
+  "trigger": "before_commit",
+  "command": "sh hooks/pre-commit-audit/pre-commit-audit.sh"
+}

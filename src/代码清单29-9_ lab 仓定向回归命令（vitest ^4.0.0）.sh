@@ -1,0 +1,1 @@
+npx vitest run tests/api/auth.dom.test.tsx tests/api/auth-refresh.test.ts tests/api/auth-sso-callback-refresh.test.ts tests/components/header-session.dom.test.tsx

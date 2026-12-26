@@ -1,0 +1,29 @@
+  # 追加在 ci.yml 的 jobs: 之下，与 test 任务平级
+  grok-review:
+    runs-on: ubuntu-latest
+    needs: test           # 测试未绿不进入审查环节
+    timeout-minutes: 15   # headless 任务必须带超时上限
+    env:
+      # 凭证从仓库密钥注入，配置文件里不出现令牌字面值
+      GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      # 官方口径回填位一：grok CLI 安装命令（与第 2 章安装基线同一来源，
+      # 从官方文档当期 Install 页复制执行）
+      # 官方口径回填位二：headless 调用命令（参数按 24.3 节表 24-1 对位，
+      # 从官方文档当期 CLI 页复制执行），输出重定向到 grok-review/ 目录
+      - name: Verify CLI and run headless task
+        run: |
+          grok --version
+      - name: Collect artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: grok-review-output
+          path: grok-review/
+          if-no-files-found: warn
